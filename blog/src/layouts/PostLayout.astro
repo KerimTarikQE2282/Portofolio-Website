@@ -58,7 +58,7 @@ const ogImage = cover ? (await getImage({ src: cover, width: 1200, format: 'jpg'
 
     {
       cover && (
-        <figure class="cover">
+        <figure class:list={['cover', { narrow: !showToc }]}>
           <Image
             src={cover}
             alt={coverAlt ?? ''}
@@ -214,6 +214,12 @@ const ogImage = cover ? (await getImage({ src: cover, width: 1200, format: 'jpg'
 
   .cover :global(img) {
     width: 100%;
+  }
+
+  /* Without a TOC sidebar the text is a single 72ch column: keep the cover the same
+     width so its right edge lines up with the text, header, and subscribe box. */
+  .cover.narrow {
+    max-width: var(--prose-width);
   }
 
   .layout {
