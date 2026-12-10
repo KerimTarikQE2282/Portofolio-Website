@@ -78,6 +78,5 @@ This is post one of a series. The plan:
 
 I'm documenting all of it. The wins, the mistakes, the two-hour detours over something that should've taken five minutes. Because that's the part the courses skip, and it's the part that actually teaches you.
 
-If you want to follow along, [follow me / subscribe link].
 
 *Understand the ground before you learn to break it.*
