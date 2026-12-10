@@ -3,6 +3,8 @@ title: "Meet Fekri Corp: The Company I'm Building to Break"
 description: "I'm building an entire enterprise network from scratch, a fake company with real infrastructure, and then I'm going to attack it."
 pubDate: 2026-12-08
 tags: [active-directory, homelab, fekri-corp]
+cover: ./images/cover.png
+coverAlt: "Glowing purple network diagram of a DMZ, internal network and domain controller, with a long-haired anime figure looking up at it from below"
 draft: false
 ---
 
@@ -24,13 +26,15 @@ A network is only interesting because of what's on it. So Fekri Corp is a real l
 
 There's an engineering team, senior and junior, who own the project and CAD files — the actual designs the company sells. There's HR, sitting on contracts and personnel records. Finance, with invoices and payroll. A CEO and a CFO at the top. And me, the lone IT admin holding it all together.
 
+![Fekri Corp org chart: CEO Feruz Abdu over three senior engineers and their junior engineers, alongside the CFO, HR, Finance, the office administrator, the IT admin accounts and two service accounts](./images/org-chart.png)
+
 Each department has data the others shouldn't see, and that's the whole point. HR shouldn't read Finance. Engineering shouldn't read HR. The office administrator shouldn't have the keys to the domain. Getting those boundaries right is the job. Getting them subtly wrong is how real companies get owned — and it's exactly the kind of mistake I'll be planting later.
 
 That mix — valuable data plus human-shaped access rules — is what makes even a small firm like this worth attacking. It's not the size of the network that matters. It's who can reach what.
 
 ## The architecture
 
-[Insert your network architecture diagram here]
+![Fekri Corp network: Internet to the DMZ (10.0.20.0/24), through JUMP01 into LabNet (10.0.10.0/24) with DC01/DNS, File01, Srv01 and Workstation01](./images/network-architecture.png)
 
 Two networks, not one.
 
